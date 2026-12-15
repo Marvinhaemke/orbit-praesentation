@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1019">
+  <meta name="description" content="Die Orbit-Präsentation folgt in Kürze.">
+  <title>Orbit-Präsentation</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: system-ui, sans-serif;
+      background: #0b1019;
+      color: #f0f7ff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      display: grid;
+      min-height: 100vh;
+      min-height: 100svh;
+      margin: 0;
+      padding: clamp(1rem, 4vw, 4rem);
+      place-items: center;
+    }
+
+    .slide {
+      display: grid;
+      width: min(100%, 80rem);
+      min-height: min(36rem, 72vw);
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+      align-items: center;
+      gap: clamp(1rem, 3vw, 3rem);
+      padding: clamp(2rem, 6vw, 6rem);
+      overflow: hidden;
+      border: 1px solid #293849;
+      border-radius: clamp(1rem, 2vw, 1.75rem);
+      background:
+        radial-gradient(ellipse at 82% 55%, #19314b 0%, transparent 55%),
+        #101926;
+      box-shadow: 0 1.5rem 5rem #05081080;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(3rem, 8.5vw, 8rem);
+      line-height: 0.96;
+      letter-spacing: -0.07em;
+    }
+
+    h1 span {
+      display: block;
+      margin-top: 0.22em;
+      color: #9af4df;
+      font-size: 0.56em;
+      letter-spacing: -0.05em;
+    }
+
+    p {
+      max-width: 24rem;
+      margin: 1.5rem 0 0;
+      color: #bbcbd9;
+      font-size: clamp(1rem, 1.8vw, 1.25rem);
+      line-height: 1.55;
+    }
+
+    .orbit {
+      position: relative;
+      display: grid;
+      width: min(100%, 27rem);
+      aspect-ratio: 1;
+      justify-self: center;
+      place-items: center;
+    }
+
+    .ring {
+      position: absolute;
+      inset: 9% 1%;
+      border: 1px solid #83c4db66;
+      border-radius: 50%;
+      transform: rotate(-33deg) scaleY(0.52);
+    }
+
+    .ring:nth-child(2) {
+      inset: 0;
+      transform: rotate(38deg) scaleY(0.68);
+    }
+
+    .ring:nth-child(3) {
+      inset: 3%;
+      border-color: #9af4df50;
+      transform: rotate(-72deg) scaleY(0.82);
+    }
+
+    .planet {
+      width: 41%;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 26%, #d2fff3 1%, #71e3d4 25%, #2c8eaa 56%, #162a49 83%);
+      box-shadow: 0 0 3rem #70e1d336;
+    }
+
+    .moon {
+      position: absolute;
+      inset: 26% 13% auto auto;
+      width: 4%;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: #a4f6e5;
+      box-shadow: 0 0 1rem #a4f6e58f;
+    }
+
+    @media (max-width: 42rem) {
+      .slide {
+        min-height: auto;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1.5rem;
+        padding: clamp(1.25rem, 6vw, 2rem);
+        background:
+          radial-gradient(ellipse at 50% 80%, #19314b 0%, transparent 65%),
+          #101926;
+      }
+
+      .orbit {
+        width: min(76%, 15rem);
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="slide">
+    <div>
+      <h1>Orbit <span>Präsentation</span></h1>
+      <p>Die Präsentation folgt in Kürze.</p>
+    </div>
+    <div class="orbit" aria-hidden="true">
+      <div class="ring"></div>
+      <div class="ring"></div>
+      <div class="ring"></div>
+      <div class="planet"></div>
+      <div class="moon"></div>
+    </div>
+  </main>
+</body>
+</html>
