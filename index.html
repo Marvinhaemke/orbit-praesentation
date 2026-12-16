@@ -55,12 +55,12 @@
         <h2>Was euch heute erwartet:</h2>
         <div class="columns trio">
           <article><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg><h3>1. Einführung</h3><ul><li>Warum Orbit?</li><li>Problem und Lösungsidee</li><li>Kernfunktionen im Überblick</li></ul></article>
-          <article><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><h3>2. Spezifikation und Modellierung</h3><ul><li>Personas und Szenarien</li><li>Zwei Konzepte im Orbit-Prototyp</li></ul></article>
+          <article><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><h3>2. Spezifikation und Modellierung</h3><ul><li>Konzept A – Recherche</li><li>Konzept B – Projektarbeit</li></ul></article>
           <article><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg><h3>3. Abschluss</h3><ul><li>Vergleich der Konzepte</li><li>Fazit und nächste Schritte</li></ul></article>
         </div>
       </div>
       <template>
-        <p>Zuerst erklären wir die Idee hinter Orbit und die wichtigsten Funktionen. Dann stellen wir Lisa und Jonas mit ihren jeweiligen Szenarien vor. An unserem gemeinsamen Prototyp zeigen wir zwei Konzepte und vergleichen sie zum Schluss.</p>
+        <p>Zuerst erklären wir die Idee hinter Orbit und die wichtigsten Funktionen. Dann begleiten wir Lisa bei ihrer Recherche und Jonas bei der Projektarbeit. Zu jeder Persona zeigen wir das Szenario und den Ablauf im gemeinsamen Orbit-Prototyp. Zum Schluss vergleichen wir beide Konzepte.</p>
         <cite>Human-Centered Design, Kapitel 3, S. 37–60.</cite>
       </template>
     </section>
@@ -121,8 +121,8 @@
       <div class="content">
         <h2>Zwei Nutzungsszenarien für Orbit</h2>
         <p class="intro">Lisa und Jonas lassen viele Tabs offen. Was möchten sie beim nächsten Öffnen wiederfinden?</p><div class="columns pair">
-          <article class="part-a"><h3>Konzept A</h3><dl><div><dt>Persona</dt><dd>Lisa A., Masterstudentin</dd></div><div><dt>Szenario</dt><dd>Recherche zu Vera F. Birkenbihl</dd></div><div><dt>Ziel</dt><dd>Erkennen, warum eine Quelle wichtig war</dd></div></dl></article>
-          <article class="part-b"><h3>Konzept B</h3><dl><div><dt>Persona</dt><dd>Jonas Weber, Webentwickler</dd></div><div><dt>Szenario</dt><dd>Wechsel zwischen zwei Kundenprojekten</dd></div><div><dt>Ziel</dt><dd>Nach einer Unterbrechung am richtigen Arbeitsschritt anknüpfen</dd></div></dl></article>
+          <article class="part-a"><h3>Konzept A – Recherche</h3><dl><div><dt>Persona</dt><dd>Lisa A., Masterstudentin</dd></div><div><dt>Szenario</dt><dd>Recherche zu Vera F. Birkenbihl</dd></div><div><dt>Ziel</dt><dd>Erkennen, warum eine Quelle wichtig war</dd></div></dl></article>
+          <article class="part-b"><h3>Konzept B – Projektarbeit</h3><dl><div><dt>Persona</dt><dd>Jonas Weber, Webentwickler</dd></div><div><dt>Szenario</dt><dd>Wechsel zwischen zwei Kundenprojekten</dd></div><div><dt>Ziel</dt><dd>Nach einer Unterbrechung am richtigen Arbeitsschritt anknüpfen</dd></div></dl></article>
         </div>
       </div>
       <template>
@@ -132,7 +132,22 @@
       </template>
     </section>
 
-    <section class="slide profile variant-a" data-chapter="Konzept A · Primärpersona" data-title="Persona A · Lisa A.">
+    <section class="slide variants overview" data-chapter="Orbit Browser · Prototyp" data-title="Ein Prototyp, zwei Konzepte">
+      <div class="content">
+        <h2>Ein Prototyp, zwei Konzepte</h2>
+        <p class="intro">Orbit verbindet die visuelle Organisation von Quellen mit der Navigation zwischen offenen Seiten.</p><div class="columns pair">
+          <article class="part-a"><svg class="icon" aria-hidden="true"><use href="#i-panels-top-left"/></svg><h3>Konzept A – Recherche</h3><p>Lisa sammelt Webseiten und Notizen in einem Rahmen auf dem Canvas. Linien zeigen, welcher Gedanke zu welcher Quelle gehört.</p></article>
+          <article class="part-b"><svg class="icon" aria-hidden="true"><use href="#i-mouse-pointer-click"/></svg><h3>Konzept B – Projektarbeit</h3><p>Im Fokusmodus bleibt die Webseite im Vordergrund. Jonas wechselt über das Tab-Rad die Seite und öffnet über die Befehlspalette ein ganzes Projekt.</p></article>
+        </div><p class="bridge">Die Befehlspalette öffnet alle Seiten eines Rahmens, den man auf dem Canvas angelegt hat.</p>
+      </div>
+      <template>
+        <p>Beide Konzepte stecken im selben Browser. Auf dem Canvas kann ich mehrere Seiten in einem benannten Rahmen sammeln. Beim nächsten Projektwechsel reicht es, den Namen in der Befehlspalette zu suchen.</p>
+        <p>Wie das Sammeln von Quellen im Alltag aussieht, zeigen wir zuerst an Lisas Recherche.</p>
+        <cite>Orbit, detaillierte Funktionsübersicht, S. 1–3. Human-Centered Design, Abschnitt 3.4, S. 53–59.</cite>
+      </template>
+    </section>
+
+    <section class="slide profile variant-a" data-chapter="Konzept A – Recherche ·&nbsp;Primärpersona" data-title="Persona A · Lisa A.">
       <div class="content">
         <h2>Lisa A.<span>, 30</span></h2>
         <p class="role">Lisa studiert Internationale Medieninformatik im ersten Mastersemester. Ihr Schwerpunkt ist die Mensch-Computer-Interaktion.</p>
@@ -149,24 +164,7 @@
       </template>
     </section>
 
-    <section class="slide profile variant-b" data-chapter="Konzept B · Persona" data-title="Persona B · Jonas Weber">
-      <div class="content">
-        <h2>Jonas Weber<span>, 29</span></h2>
-        <p class="role">Webentwickler. Er betreut mehrere Kundenprojekte parallel und arbeitet täglich sieben bis zehn Stunden im Browser.</p>
-        <div class="columns trio">
-          <article><h3>Ziele</h3><p>Zwischen Projekten wechseln und nach einer Unterbrechung an der richtigen Stelle weiterarbeiten.</p></article>
-          <article><h3>Frustrationen</h3><p>Tickets und Testseiten sehen in der Tableiste fast gleich aus. Bei jedem Wechsel muss Jonas die passenden Tabs zusammensuchen.</p></article>
-          <article><h3>Nutzungskontext</h3><p>Jonas hat oft 30 bis 60 Tabs offen. Er nutzt Erweiterungen und schließt Seiten erst, wenn eine Aufgabe erledigt ist.</p></article>
-        </div>
-      </div>
-      <template>
-        <p>Bei Jonas entsteht die Unübersichtlichkeit durch parallele Projekte. Für jedes braucht er ein Ticket, die Dokumentation und eine Testseite. Er lässt diese Tabs bewusst offen, weil er später daran weiterarbeiten möchte.</p>
-        <p>Bei 30 bis 60 offenen Tabs hilft Jonas der Seitentitel allein oft wenig. Er möchte auf einen Blick erkennen, zu welchem Kundenprojekt eine Seite gehört.</p>
-        <cite>Orbit Browser, manuelle Persona Jonas Weber, S. 1. Human-Centered Design, Abschnitt 3.1, S. 39–40.</cite>
-      </template>
-    </section>
-
-    <section class="slide showcase variant-a project-story" data-chapter="Konzept A · Szenario" data-title="Lisas Birkenbihl-Recherche">
+    <section class="slide showcase variant-a project-story" data-chapter="Konzept A – Recherche · Szenario" data-title="Szenario A · Lisas Recherche">
       <div class="content">
         <div>
           <p class="eyebrow">Szenario</p>
@@ -194,7 +192,53 @@
       </template>
     </section>
 
-    <section class="slide showcase variant-b project-story" data-chapter="Konzept B · Szenario" data-title="Jonas wechselt das Kundenprojekt">
+    <section class="slide showcase variant-a radial" data-chapter="Konzept A – Recherche · Prototyp" data-title="Konzept A – Recherche">
+      <div class="content">
+        <div>
+          <p class="eyebrow">Visuelle Organisation</p>
+          <h2>Vom Zitat zur Notiz</h2>
+          <h3>Text markieren</h3>
+          <p>Lisa markiert eine Passage im Fachartikel. Ein kurzer Rechtsklick öffnet das Seitenrad. Unter „Send to canvas“ wählt sie „Save text as note“.</p>
+          <h3>Quelle wiederfinden</h3>
+          <p>Im Rahmen „Methode &amp; Kritik“ findet Lisa die Notiz mit dem Zitat und der Webadresse des Artikels. Sie kann direkt ergänzen, warum die Passage wichtig ist.</p>
+        </div>
+        <figure>
+          <button type="button" class="shot" aria-label="Ansicht im Orbit-Prototyp vergrößern">
+            <img data-view="seitenrad" data-caption="„Send to canvas“ im Seitenrad" src="assets/seitenrad.webp" alt="Über „Send to canvas“ kann Lisa die Seite als Karte oder markierten Text als Notiz speichern.">
+            <img hidden data-view="ablage" data-caption="Lisa wählt den Rahmen „Methode & Kritik“ aus." src="assets/ablage.webp" alt="Im Untermenü von „Save text as note“ ist der Rahmen „Methode & Kritik“ hervorgehoben.">
+            <img hidden data-view="quellnotiz" data-caption="Beispielnotiz mit fiktivem Text und Quellenadresse" src="assets/quellnotiz.webp" alt="Die Notiz enthält die Frage „Welche Rolle spielt Neugier beim Lernen?“ und darunter die Adresse https://lernen.example/methode.">
+            <svg class="icon" aria-hidden="true"><use href="#i-zoom-in"/></svg>
+          </button>
+          <figcaption aria-live="polite">„Send to canvas“ im Seitenrad</figcaption>
+          <div class="choices" role="group" aria-label="Ansicht auswählen"><button type="button" data-choice="seitenrad" aria-pressed="true">Seitenrad</button><button type="button" data-choice="ablage" aria-pressed="false">Rahmen</button><button type="button" data-choice="quellnotiz" aria-pressed="false">Notiz</button></div>
+        </figure>
+      </div>
+      <template>
+        <p>Einen Vortrag speichert Lisa als Karte, indem sie die Seite oder den Link aufs Canvas schickt. Im Fachartikel interessiert sie nur eine Passage. In unserem Beispiel markiert sie die Frage „Welche Rolle spielt Neugier beim Lernen?“</p>
+        <p>Nach dem Rechtsklick wählt Lisa „Send to canvas“ und „Save text as note“. Sie legt die Notiz im Rahmen „Methode &amp; Kritik“ ab. Orbit fügt die Webadresse unter dem Text ein. Lisa kann jetzt ihre Gedanken dazu aufschreiben.</p>
+        <p>Lisa will die Quelle eines Zitats wiederfinden. Bei Jonas geht es darum, nach einer Unterbrechung an der richtigen Stelle weiterzuarbeiten.</p>
+        <cite>Soll-Szenario des Teams zu Lisas Birkenbihl-Recherche. Orbit, detaillierte Funktionsübersicht, S. 1–3. <a href="https://github.com/Marvinhaemke/orbit-browser/tree/78da9c78cbed89e77c6125762af14351b787195e/overlay/browser" target="_blank" rel="noopener">Orbit-Oberfläche</a> mit fiktiven Beispieldaten.</cite>
+      </template>
+    </section>
+
+    <section class="slide profile variant-b" data-chapter="Konzept B – Projektarbeit · Persona" data-title="Persona B · Jonas Weber">
+      <div class="content">
+        <h2>Jonas Weber<span>, 29</span></h2>
+        <p class="role">Webentwickler. Er betreut mehrere Kundenprojekte parallel und arbeitet täglich sieben bis zehn Stunden im Browser.</p>
+        <div class="columns trio">
+          <article><h3>Ziele</h3><p>Zwischen Projekten wechseln und nach einer Unterbrechung an der richtigen Stelle weiterarbeiten.</p></article>
+          <article><h3>Frustrationen</h3><p>Tickets und Testseiten sehen in der Tableiste fast gleich aus. Bei jedem Wechsel muss Jonas die passenden Tabs zusammensuchen.</p></article>
+          <article><h3>Nutzungskontext</h3><p>Jonas hat oft 30 bis 60 Tabs offen. Er nutzt Erweiterungen und schließt Seiten erst, wenn eine Aufgabe erledigt ist.</p></article>
+        </div>
+      </div>
+      <template>
+        <p>Bei Jonas entsteht die Unübersichtlichkeit durch parallele Projekte. Für jedes braucht er ein Ticket, die Dokumentation und eine Testseite. Er lässt diese Tabs bewusst offen, weil er später daran weiterarbeiten möchte.</p>
+        <p>Bei 30 bis 60 offenen Tabs hilft Jonas der Seitentitel allein oft wenig. Er möchte auf einen Blick erkennen, zu welchem Kundenprojekt eine Seite gehört.</p>
+        <cite>Orbit Browser, manuelle Persona Jonas Weber, S. 1. Human-Centered Design, Abschnitt 3.1, S. 39–40.</cite>
+      </template>
+    </section>
+
+    <section class="slide showcase variant-b project-story" data-chapter="Konzept B – Projektarbeit · Szenario" data-title="Szenario B · Jonas’ Projektwechsel">
       <div class="content">
         <div>
           <p class="eyebrow">Szenario</p>
@@ -222,50 +266,7 @@
       </template>
     </section>
 
-    <section class="slide variants overview" data-chapter="Orbit Browser · Prototyp" data-title="Ein Prototyp, zwei Konzepte">
-      <div class="content">
-        <h2>Ein Prototyp, zwei Konzepte</h2>
-        <p class="intro">Orbit verbindet die visuelle Organisation von Quellen mit der Navigation zwischen offenen Seiten.</p><div class="columns pair">
-          <article class="part-a"><svg class="icon" aria-hidden="true"><use href="#i-panels-top-left"/></svg><h3>A · Quellen verknüpfen</h3><p>Auf dem Canvas lassen sich Webseiten und Notizen in einem Rahmen anordnen. Linien zeigen, welcher Gedanke zu welcher Quelle gehört.</p></article>
-          <article class="part-b"><svg class="icon" aria-hidden="true"><use href="#i-mouse-pointer-click"/></svg><h3>B · Zwischen Seiten wechseln</h3><p>Im Fokusmodus bleibt die Webseite im Vordergrund. Jonas wechselt über das Tab-Rad die Seite und öffnet über die Befehlspalette ein ganzes Projekt.</p></article>
-        </div><p class="bridge">Die Befehlspalette öffnet alle Seiten eines Rahmens, den man auf dem Canvas angelegt hat.</p>
-      </div>
-      <template>
-        <p>Beide Konzepte stecken im selben Browser. Auf dem Canvas kann ich mehrere Seiten in einem benannten Rahmen sammeln. Beim nächsten Projektwechsel reicht es, den Namen in der Befehlspalette zu suchen.</p>
-        <p>Der Rahmen verbindet die beiden Konzepte. Ich lege ihn auf der Arbeitsfläche an und kann ihn später von einer Webseite aus öffnen.</p>
-        <cite>Orbit, detaillierte Funktionsübersicht, S. 1–3. Human-Centered Design, Abschnitt 3.4, S. 53–59.</cite>
-      </template>
-    </section>
-
-    <section class="slide showcase variant-a radial" data-chapter="Konzept A · Orbit-Prototyp" data-title="Vom Zitat zur Notiz">
-      <div class="content">
-        <div>
-          <p class="eyebrow">Visuelle Organisation</p>
-          <h2>Vom Zitat zur Notiz</h2>
-          <h3>Text markieren</h3>
-          <p>Lisa markiert eine Passage im Fachartikel. Ein kurzer Rechtsklick öffnet das Seitenrad. Unter „Send to canvas“ wählt sie „Save text as note“.</p>
-          <h3>Quelle wiederfinden</h3>
-          <p>Im Rahmen „Methode &amp; Kritik“ findet Lisa die Notiz mit dem Zitat und der Webadresse des Artikels. Sie kann direkt ergänzen, warum die Passage wichtig ist.</p>
-        </div>
-        <figure>
-          <button type="button" class="shot" aria-label="Ansicht im Orbit-Prototyp vergrößern">
-            <img data-view="seitenrad" data-caption="„Send to canvas“ im Seitenrad" src="assets/seitenrad.webp" alt="Über „Send to canvas“ kann Lisa die Seite als Karte oder markierten Text als Notiz speichern.">
-            <img hidden data-view="ablage" data-caption="Lisa wählt den Rahmen „Methode & Kritik“ aus." src="assets/ablage.webp" alt="Im Untermenü von „Save text as note“ ist der Rahmen „Methode & Kritik“ hervorgehoben.">
-            <img hidden data-view="quellnotiz" data-caption="Beispielnotiz mit fiktivem Text und Quellenadresse" src="assets/quellnotiz.webp" alt="Die Notiz enthält die Frage „Welche Rolle spielt Neugier beim Lernen?“ und darunter die Adresse https://lernen.example/methode.">
-            <svg class="icon" aria-hidden="true"><use href="#i-zoom-in"/></svg>
-          </button>
-          <figcaption aria-live="polite">„Send to canvas“ im Seitenrad</figcaption>
-          <div class="choices" role="group" aria-label="Ansicht auswählen"><button type="button" data-choice="seitenrad" aria-pressed="true">Seitenrad</button><button type="button" data-choice="ablage" aria-pressed="false">Rahmen</button><button type="button" data-choice="quellnotiz" aria-pressed="false">Notiz</button></div>
-        </figure>
-      </div>
-      <template>
-        <p>Einen Vortrag speichert Lisa als Karte, indem sie die Seite oder den Link aufs Canvas schickt. Im Fachartikel interessiert sie nur eine Passage. In unserem Beispiel markiert sie die Frage „Welche Rolle spielt Neugier beim Lernen?“</p>
-        <p>Nach dem Rechtsklick wählt Lisa „Send to canvas“ und „Save text as note“. Sie legt die Notiz im Rahmen „Methode &amp; Kritik“ ab. Orbit fügt die Webadresse unter dem Text ein. Lisa kann jetzt ihre Gedanken dazu aufschreiben.</p>
-        <cite>Soll-Szenario des Teams zu Lisas Birkenbihl-Recherche. Orbit, detaillierte Funktionsübersicht, S. 1–3. <a href="https://github.com/Marvinhaemke/orbit-browser/tree/78da9c78cbed89e77c6125762af14351b787195e/overlay/browser" target="_blank" rel="noopener">Orbit-Oberfläche</a> mit fiktiven Beispieldaten.</cite>
-      </template>
-    </section>
-
-    <section class="slide showcase variant-b radial" data-chapter="Konzept B · Orbit-Prototyp" data-title="Fokusmodus und Tab-Rad">
+    <section class="slide showcase variant-b radial" data-chapter="Konzept B – Projektarbeit · Prototyp" data-title="Konzept B – Projektarbeit">
       <div class="content">
         <div>
           <p class="eyebrow">Navigation</p>
@@ -297,7 +298,7 @@
       <div class="content">
         <h2>Die beiden Konzepte im Vergleich</h2>
         <table>
-          <thead><tr><th scope="col">Merkmal</th><th scope="col" class="part-a">Konzept A</th><th scope="col" class="part-b">Konzept B</th></tr></thead>
+          <thead><tr><th scope="col">Merkmal</th><th scope="col" class="part-a">Konzept A – Recherche</th><th scope="col" class="part-b">Konzept B – Projektarbeit</th></tr></thead>
           <tbody>
             <tr><th scope="row">Persona</th><td>Lisa, Masterstudentin mit Schwerpunkt Mensch-Computer-Interaktion</td><td>Jonas, Webentwickler mit mehreren Kundenprojekten</td></tr>
             <tr><th scope="row">Szenario</th><td>Vorträge sammeln und die Quelle eines Zitats wiederfinden</td><td>Zwischen Kundenprojekten wechseln und die Arbeit fortsetzen</td></tr>
