@@ -20,13 +20,15 @@ test('GET, Start, Beitritt, Bildwechsel und Ende', async () => {
   const updated = await (await change({
     ...a, action: 'set', slide: 9, views: [2, 0, 0, 0], zoom: true
   })).json();
-  assert.notEqual(updated.revision, a.revision);
+  assert.ok(updated.revision > a.revision);
   assert.equal(updated.slide, 9);
   assert.deepEqual(await waiting, updated);
   assert.equal((await change({ ...a, action: 'set', slide: 7 })).status, 409);
   assert.equal((await change({ ...updated, action: 'end', session: 'expired' })).status, 409);
   assert.deepEqual(await read(), updated);
-  assert.deepEqual(await (await change({ action: 'end', session: a.session })).json(), { session: null });
+  const ended = await (await change({ action: 'end', session: a.session })).json();
+  assert.equal(ended.session, null);
+  assert.ok(ended.revision > updated.revision);
   assert.equal((await change({ ...updated, action: 'set' })).status, 409);
   assert.equal((await read()).session, null);
 });

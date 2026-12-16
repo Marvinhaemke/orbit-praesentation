@@ -6,7 +6,7 @@ if (location.protocol === 'https:' || location.protocol === 'http:') {
   const label = button.querySelector('span');
   const notice = $('notice');
   const skipKey = 'orbit:local-session';
-  let state = { session: null };
+  let state = { session: null, revision: 0 };
   let skipped = null;
   let disconnected = false;
   let writing = false;
@@ -45,6 +45,8 @@ if (location.protocol === 'https:' || location.protocol === 'http:') {
     status();
   }
   function receive(next, force = false) {
+    if (next.revision < state.revision && (next.session || next.revision ||
+        (state.session && state.expires > Date.now()))) return;
     const wasLive = joined();
     const changed = state.session !== next.session;
     const refresh = force || disconnected || next.revision !== state.revision;
@@ -177,7 +179,11 @@ if (location.protocol === 'https:' || location.protocol === 'http:') {
         const data = { action, session: state.session, revision: state.revision };
         if (action !== 'end') Object.assign(data, pending || presentState());
         pending = null;
-        const { snapshot, conflict } = await request(data, new AbortController());
+        let { snapshot, conflict } = await request(data, new AbortController());
+        if (conflict && snapshot.revision < state.revision) {
+          ({ snapshot, conflict } = await request(data, new AbortController()));
+          if (snapshot.revision < state.revision) throw new Error('Veraltete Version');
+        }
         if (conflict || !snapshot.session) pending = null;
         if (action !== 'set' && showingDialog()) dismiss();
         if (action === 'start') follow(true);
