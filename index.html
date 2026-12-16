@@ -9,6 +9,7 @@
   <link rel="icon" href="assets/orbit.svg" type="image/svg+xml">
   <link rel="stylesheet" href="slides.css">
   <script src="slides.js" defer></script>
+  <script src="live.js" defer></script>
 </head>
 <body>
   <!-- Ausgewählte Lucide-Symbole. Lizenz unter assets/licenses/lucide.txt. -->
@@ -333,6 +334,7 @@
         <button id="overview" type="button" aria-label="Folienübersicht" title="Folienübersicht (Ü)" aria-keyshortcuts="Ü"><svg class="icon" aria-hidden="true"><use href="#i-layout-grid"/></svg></button>
         <button id="notes" type="button" aria-label="Sprechnotizen und Quellen" title="Sprechnotizen und Quellen (N)" aria-keyshortcuts="N"><svg class="icon" aria-hidden="true"><use href="#i-notepad-text"/></svg></button>
         <button id="fullscreen" type="button" aria-label="Vollbild" title="Vollbild (F)" aria-keyshortcuts="F"><svg class="icon" aria-hidden="true"><use href="#i-maximize"/></svg></button>
+        <button id="live" type="button" hidden aria-label="Gemeinsam präsentieren" aria-haspopup="dialog" title="Gemeinsam präsentieren"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><span>Gemeinsam</span></button>
       </div>
       <div class="pager">
         <output id="counter" aria-live="polite" aria-atomic="true"></output>
@@ -340,6 +342,7 @@
         <button id="next" type="button" title="Weiter (Pfeil rechts)" aria-label="Nächste Folie"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
       </div>
     </nav>
+    <div id="notice" role="status" hidden></div>
     <div id="progress" aria-hidden="true"></div>
   </main>
 

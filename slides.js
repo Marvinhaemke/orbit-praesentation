@@ -8,6 +8,8 @@ const body = $('dialog-content');
 const pad = n => String(n).padStart(2, '0');
 const firstIndex = () => Math.min(slides.length, Math.max(1, Number(location.hash.slice(1)) || 1)) - 1;
 let current = 0;
+const galleries = slides.filter(slide => slide.querySelector('.shot'));
+let publish = () => {}; // Offline bleibt die Präsentation vollständig lokal.
 
 function fit() {
   deck.style.setProperty('--scale', Math.min(innerWidth / 1440, innerHeight / 810));
@@ -35,7 +37,8 @@ slides.forEach((slide, i) => {
   });
 });
 
-function show(index, sync = true) {
+function show(index, sync = true, local = true) {
+  const previous = current;
   current = Math.max(0, Math.min(slides.length - 1, Math.trunc(index)));
   slides.forEach((s,i) => s.classList.toggle('active',i === current));
   const active = slides[current];
@@ -51,6 +54,36 @@ function show(index, sync = true) {
     const hash = '#' + (current+1);
     try { history.replaceState(null,'',hash); } catch { location.hash = hash; }
   }
+  if (local && current !== previous) publish();
+}
+
+function choose(section, index) {
+  section.querySelectorAll('[data-choice]').forEach((button, i) => {
+    button.setAttribute('aria-pressed', i === index);
+  });
+  section.querySelectorAll('[data-view]').forEach((img, i) => {
+    img.hidden = i !== index;
+    if (!img.hidden) section.querySelector('figcaption').textContent = img.dataset.caption;
+  });
+}
+function presentState() {
+  const views = galleries.map(section =>
+    [...section.querySelectorAll('[data-view]')].findIndex(img => !img.hidden));
+  return { slide: current + 1, views, zoom: panel.open && panel.classList.contains('zoom') };
+}
+function applyPresentation(state) {
+  if (state.slide !== current + 1) show(state.slide - 1, true, false);
+  galleries.forEach((section, i) => choose(section, state.views[i]));
+  if (panel.open && panel.classList.contains('notes')) notes();
+  if (panel.open && panel.classList.contains('index')) {
+    [...body.children].forEach((button, i) => {
+      if (i === current) button.setAttribute('aria-current', 'page');
+      else button.removeAttribute('aria-current');
+    });
+  }
+  if (panel.open && !panel.classList.contains('zoom')) return;
+  if (state.zoom) showZoom();
+  else if (panel.open) panel.close();
 }
 function openPanel(mode, title, content) {
   panel.className = mode;
@@ -105,29 +138,34 @@ $('notes').onclick = notes;
 $('fullscreen').onclick = toggleScreen;
 $('next').onclick = () => show(current + 1);
 $('prev').onclick = () => show(current - 1);
-$('close').onclick = () => panel.close();
+function dismiss() {
+  const zoom = panel.classList.contains('zoom');
+  panel.close();
+  if (zoom) publish();
+}
+$('close').onclick = dismiss;
+panel.addEventListener('cancel', event => { event.preventDefault(); dismiss(); });
 panel.addEventListener('click', event => {
   if (event.target !== panel) return;
   const box = panel.getBoundingClientRect();
   if (event.clientX < box.left || event.clientX > box.right ||
-      event.clientY < box.top || event.clientY > box.bottom) panel.close();
+      event.clientY < box.top || event.clientY > box.bottom) dismiss();
 });
-for (const button of deck.querySelectorAll('.shot')) {
-  button.onclick = () => {
-    const img = button.querySelector('img:not([hidden])').cloneNode();
-    img.onclick = () => panel.close();
-    openPanel('zoom', slides[current].dataset.title, img);
-  };
+function showZoom() {
+  const img = slides[current].querySelector('.shot img:not([hidden])')?.cloneNode();
+  if (!img) return;
+  img.onclick = dismiss;
+  openPanel('zoom', slides[current].dataset.title, img);
 }
-for (const choice of deck.querySelectorAll('[data-choice]')) {
-  choice.onclick = () => {
-    const section = choice.closest('.slide');
-    section.querySelectorAll('[data-choice]').forEach(node => node.setAttribute('aria-pressed', node === choice));
-    section.querySelectorAll('[data-view]').forEach(img => {
-      img.hidden = img.dataset.view !== choice.dataset.choice;
-      if (!img.hidden && img.dataset.caption) section.querySelector('figcaption').textContent = img.dataset.caption;
-    });
-  };
+for (const section of galleries) {
+  section.querySelector('.shot').onclick = () => { showZoom(); publish(); };
+  section.querySelectorAll('[data-choice]').forEach((choice, index) => {
+    choice.onclick = () => {
+      if (choice.getAttribute('aria-pressed') === 'true') return;
+      choose(section, index);
+      publish();
+    };
+  });
 }
 window.addEventListener('keydown', event => {
   if (event.altKey || event.ctrlKey || event.metaKey || event.defaultPrevented) return;

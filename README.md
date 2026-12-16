@@ -2,7 +2,22 @@
 
 [Präsentation öffnen](https://orbit-praesentation.vercel.app/)
 
-Die statische Website läuft direkt im Browser. Lokal genügt es, `index.html` zu öffnen und den Ordner `assets` sowie die Dateien `slides.css` und `slides.js` daneben zu belassen. Sie benötigt keinen Build und ruft im Vortrag keine externen Ressourcen ab.
+Die Folien laufen auch offline. Dazu `index.html` direkt öffnen und den Ordner `assets` sowie die Dateien `slides.css`, `slides.js` und `live.js` daneben belassen. Die gemeinsame Steuerung steht auf der Website zur Verfügung.
+
+## Gemeinsam präsentieren
+
+1. Öffnet die [Präsentation](https://orbit-praesentation.vercel.app/). Ohne aktive Sitzung blättert jede Person unabhängig.
+2. Wählt auf einem Gerät die erste gewünschte Folie. Klickt unten links auf **Gemeinsam** (auf dem Handy das Personensymbol) und dann auf **Gemeinsam starten**. Bereits geöffnete Seiten folgen nach wenigen Sekunden. Wer den Link später öffnet, sieht den aktuellen Stand.
+3. Sobald **Live** erscheint, können **alle mit dem öffentlichen Link** blättern, über die Übersicht springen, Bildansichten wählen und Bilder vergrößern oder schließen. Das Öffnen von Notizen, Übersicht und Vollbild wirkt nur auf dem eigenen Gerät. Die Notizen sind für alle über **N** zugänglich.
+4. Unter **Live** könnt ihr den Link kopieren, die Sitzung nur für euch verlassen und später wieder beitreten oder **Für alle beenden** wählen. Nach 30 Minuten ohne gemeinsame Aktion erlischt die Sitzung.
+
+Es gibt eine gemeinsame Sitzung ohne Anmeldung oder Raumcode. Wer die Seite öffnet, kann auch die Sitzung beenden. Bei einer Verbindungsunterbrechung kann man lokal blättern. Nach dem Wiederverbinden hat die gemeinsame Ansicht Vorrang.
+
+### Technik
+
+Die Vercel Function `/api/live` speichert im flüchtigen Runtime Cache die Sitzungskennung, die Version mit Ablaufzeit, die Foliennummer, die vier Bildauswahlen und den Zoomstatus. Die Region in `vercel.json` muss für alle Geräte dieselbe sein. Ein Cache-Verlust kann die Sitzung vorzeitig beenden. Dann einfach auf der gewünschten Folie neu starten.
+
+Mit Node.js ab Version 22 lassen sich nach `npm ci` die Tests über `npm test` ausführen. Für einen lokalen Funktionstest im Browser mit `vercel dev` starten. Ein rein statischer Webserver stellt die gemeinsame Steuerung nicht bereit.
 
 ## Vortragen
 
