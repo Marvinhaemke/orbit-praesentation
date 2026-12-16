@@ -10,14 +10,14 @@ Die statische Website läuft direkt im Browser. Lokal genügt es, `index.html` z
 - **F** schaltet das Vollbild ein oder aus. **Ü** oder **O** öffnet die Übersicht.
 - **N** öffnet die Sprechnotizen und Quellen auf demselben Bildschirm. Die Pfeiltasten wechseln dabei auch die Notizen. **Esc** schließt den Dialog.
 - Die Bilder auf den Folien 10, 12 und 13 lassen sich per Klick vergrößern. Die Beschriftungen unter dem Bild wechseln die Ansicht.
-- [Fokusgruppe](https://orbit-praesentation.vercel.app/#4) behandelt die bisherige Tab-Nutzung. Variante A (Mint) folgt Lena auf den Folien 7, 9 und 12. Variante B (Orange) folgt Jonas auf den Folien 8, 10 und 13.
-- Der URL-Zusatz `#10` führt direkt zum Projektwechsel. Über die Druckansicht lassen sich die Folien im Querformat als PDF sichern.
+- [Fokusgruppe](https://orbit-praesentation.vercel.app/#4) behandelt die bisherige Tab-Nutzung. Konzept A (Mint) folgt Lisa auf den Folien 7, 9 und 12. Konzept B (Orange) folgt Jonas auf den Folien 8, 10 und 13.
+- Folie 11 zeigt, wie das Canvas und die Navigation im gemeinsamen Orbit-Prototyp zusammenwirken. Der URL-Zusatz `#10` führt direkt zum Projektwechsel. Über die Druckansicht lassen sich die Folien im Querformat als PDF sichern.
 
 ## Inhalte ändern
 
 Jedes `section.slide` in `index.html` entspricht einer Folie. `data-chapter` bestimmt die Kopfzeile und `data-title` den Titel in der Übersicht. Im jeweiligen `template` stehen die Sprechnotizen und Quellen. Die Nummerierung entsteht automatisch.
 
-Die Folie zur Fokusgruppe stützt sich auf die Fragen zum bisherigen Tab-Verhalten und den Verbesserungswünschen auf den Seiten 1 bis 4 des Berichts. Die Altersangaben und die Zahl der geöffneten Tabs in den Personenprofilen sind Modellannahmen.
+Die Folie zur Fokusgruppe stützt sich auf die Fragen zum bisherigen Tab-Verhalten und den Verbesserungswünschen auf den Seiten 1 bis 4 des Berichts. Beide Personas entstanden unabhängig von der Fokusgruppe. Einige der für die Personas befragten Personen nahmen auch an der Fokusgruppe teil. Lisas Profil beruht auf einer offenen Befragung von drei Personen. Die Zahlen zu geöffneten Tabs stammen aus den jeweiligen Profilen oder Szenarien. Die Notizen auf dem Canvas sind fiktive Beispiele.
 
 ## Bild- und Schriftquellen
 

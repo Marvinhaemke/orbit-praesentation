@@ -213,9 +213,11 @@ li::marker { color:var(--accent); font-size:.78em }
 .showcase .choices button { font-size:20px; padding:6px 0 8px }
 .radial .shot:has([data-view="tab-rad"]:not([hidden])) { box-shadow:none; background:none }
 .radial .shot:has([data-view="tab-rad"]:not([hidden])) img { transform:scale(1.05) }
-.overview h4 { margin:0 0 12px; font-weight:570; letter-spacing:-.024em; font-size:30px }
-.overview p.question { color:var(--accent); font-size:25px; margin-top:26px }
-.overview .intro { max-width:1070px }
+.overview .columns { margin-top:42px }
+.overview .icon { width:35px; height:35px; float:left; margin:2px 15px 0 0 }
+.overview h3 { font-size:30px }
+.overview .intro { max-width:1100px }
+.overview .bridge { margin-top:40px; padding-top:24px; border-top:1px solid var(--hair); font-size:27px; color:var(--white); font-weight:550; text-wrap:balance }
 .comparison table { table-layout:fixed; border-collapse:collapse; text-align:left; margin-top:46px; width:100% }
 .comparison thead th { font-size:21px; padding-bottom:16px; color:var(--accent) }
 .comparison thead th:first-child { width:20%; color:var(--muted) }
@@ -280,9 +282,10 @@ li::marker { color:var(--accent); font-size:.78em }
 
   .slide h2 { font-size:clamp(35px,8vw,60px); margin-bottom:16px }
   .profile h2 { font-size:clamp(48px,11vw,80px) }
-  .slide h3, .overview h4, .columns.six h3, .profile .trio h3, .columns.trio h3 { font-size:23px; margin-bottom:9px }
+  .slide h3, .columns.six h3, .profile .trio h3, .columns.trio h3 { font-size:23px; margin-bottom:9px }
   .slide p:not(.eyebrow,.source,.count,.byline), .slide .columns p, .showcase p:not(.eyebrow), .slide .columns li, .showcase li, .variants dd { font-size:19px; line-height:1.41 }
   .slide .intro, .slide .role { margin-top:0 }
+  .overview .bridge { margin-top:8px; padding-top:19px }
   .eyebrow,.source,.slide figcaption { font-size:16px }
   .slide .columns { display:flex; flex-direction:column; gap:0; margin-top:12px }
   .slide .columns article, .slide .columns article:first-child { padding:18px 0; border-top:1px solid var(--hair); border-left:0 }
