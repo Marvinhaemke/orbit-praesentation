@@ -57,7 +57,7 @@
         <div class="columns trio">
           <article><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg><h3>1. Einführung</h3><ul><li>Problem und Lösungsidee</li><li>Fokusgruppe</li><li>Kernfunktionen im Überblick</li></ul></article>
           <article><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><h3>2. Spezifikation und Modellierung</h3><ul><li>Konzept A – Recherche</li><li>Konzept B – Projektarbeit</li></ul></article>
-          <article><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg><h3>3. Abschluss</h3><ul><li>Vergleich der Konzepte</li><li>Fazit und nächste Schritte</li></ul></article>
+          <article><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg><h3>3. Abschluss</h3><ul><li>Vergleich der Konzepte</li><li>Nächste Schritte und Diskussion</li></ul></article>
         </div>
       </div>
       <template>
@@ -99,7 +99,7 @@
       </template>
     </section>
 
-    <section class="slide paper features" data-chapter="Einführung · Prototyp-Demo · Kernfunktionen" data-title="Was Orbit ausmacht">
+    <section class="slide paper features" data-chapter="Einführung · Prototyp-Demo · Kernfunktionen" data-title="Was Orbit ausmacht &amp; Demo">
       <div class="content">
         <h2>Was Orbit ausmacht &amp; Demo</h2>
         <div class="columns six">
@@ -112,9 +112,18 @@
         </div>
       </div>
       <template>
-        <p>Das Canvas dient zum Sammeln. Über das Radialmenü oder die Befehlspalette lässt sich zwischen Seiten wechseln. Der Fokusmodus blendet die Leisten aus.</p>
-        <p>Mit Peek kann ich eine Seite direkt über dem Canvas bedienen. Compare öffnet zwei Seiten nebeneinander. Die technische Grundlage dafür ist Firefox.</p>
-        <cite>Orbit, detaillierte Funktionsübersicht, S. 1–3.</cite>
+        <p>Denkt kurz an den ältesten Tab, den ihr gerade offen habt. Wisst ihr noch, warum ihr ihn aufgehoben habt?</p>
+        <p>Ein Anstoß für Orbit war für mich der Vortrag „Are we stuck with the same Desktop UX forever?“ von Scott Jenson. Seine Frage zum Desktop habe ich mir dann für Browser gestellt. Fast überall sehe ich oben eine Reihe Tabs. Warum organisieren wir eine schnelle Suche und eine wochenlange Recherche eigentlich auf dieselbe Art?</p>
+        <p>Der Tabtitel sagt mir, welche Seite ich offen habe. Aber wo steht, was ich mit ihr vorhatte? Das zeige ich euch am Vortrag selbst.</p>
+        <ol class="demo" aria-label="Zeit ab Beginn der Folie">
+          <li><strong>0:40</strong> Zum pausierten Vortrag wechseln. „Ich wollte mir dazu eine Frage merken. Welche Aufgabe soll ein Tab für mich festhalten?“</li>
+          <li><strong>1:05</strong> Neben dem Video kurz rechtsklicken. „Send to canvas“ → „Add page card“ → „Browser-UX“ wählen.</li>
+          <li><strong>1:40</strong> „Und jetzt schließe ich genau diesen Tab.“ Strg + W drücken, dann im selben Fenster mit Strg + T das Canvas öffnen.</li>
+          <li><strong>2:10</strong> Karte und Notiz zeigen. „Die Frage habe ich selbst aufgeschrieben. Jetzt weiß ich auch morgen noch, wozu ich den Vortrag brauche.“</li>
+          <li><strong>2:50</strong> Vortrag über „Open“ wieder öffnen. Zur Präsentation wechseln. „Wann lohnt sich dieser kleine Umweg? Dafür schauen wir uns zwei Situationen an.“</li>
+        </ol>
+        <p class="cue">Vorab den Vortrag pausieren und einen zweiten Tab im selben Orbit-Fenster offen lassen. Im Rahmen „Browser-UX“ die Notiz „Welche Aufgabe soll ein Tab für mich festhalten?“ anlegen. Nach 3:20 Minuten an Folie 6 übergeben. So bleiben 40 Sekunden Reserve.</p>
+        <cite>Scott Jenson, <a href="https://www.youtube.com/watch?v=1fZTOjd_bOQ" target="_blank" rel="noopener">Are we stuck with the same Desktop UX forever?</a> Ubuntu Summit 25.10, Canonical Ubuntu. Orbit, detaillierte Funktionsübersicht, S. 1–3.</cite>
       </template>
     </section>
 
@@ -142,8 +151,10 @@
         </div><p class="bridge">Rahmen auf dem Canvas anlegen und alle zugehörigen Seiten über die Befehlspalette öffnen</p>
       </div>
       <template>
-        <p>Beide Konzepte stecken im selben Browser. Auf dem Canvas kann ich mehrere Seiten in einem benannten Rahmen sammeln. Beim nächsten Projektwechsel reicht es, den Namen in der Befehlspalette zu suchen.</p>
-        <p>Wie das Sammeln von Quellen im Alltag aussieht, zeigen wir zuerst an Lisas Recherche.</p>
+        <p>In der Demo habe ich eine Seite abgelegt und sie später wieder geöffnet. Genau an diesen beiden Stellen setzen unsere Konzepte an.</p>
+        <p>Beim Ablegen entscheide ich, welche Quellen zusammengehören und was ich mir dazu merken will. Beim Zurückkommen möchte ich möglichst wenig davon noch einmal zusammensuchen. Der Rahmen verbindet beides. Auf dem Canvas ordne ich die Seiten räumlich an. Über die Befehlspalette kann ich denselben Rahmen beim Namen aufrufen.</p>
+        <p>Bei einer kurzen Suche wäre mir das Sortieren wahrscheinlich zu viel Arbeit. Bei einer Recherche über mehrere Wochen sieht das anders aus. Genau so eine Recherche macht Lisa.</p>
+        <p class="cue">Erst auf die beiden Spalten zeigen, dann auf die Verbindung unten. Für Folie 8 an deine Teampartnerin übergeben.</p>
         <cite>Orbit, detaillierte Funktionsübersicht, S. 1–3. Human-Centered Design, Abschnitt 3.4, S. 53–59.</cite>
       </template>
     </section>
@@ -233,8 +244,10 @@
         </div>
       </div>
       <template>
-        <p>Bei Jonas entsteht die Unübersichtlichkeit durch parallele Projekte. Für jedes braucht er ein Ticket, die Dokumentation und eine Testseite. Er lässt diese Tabs bewusst offen, weil er später daran weiterarbeiten möchte.</p>
-        <p>Bei 30 bis 60 offenen Tabs hilft Jonas der Seitentitel allein oft wenig. Er möchte auf einen Blick erkennen, zu welchem Kundenprojekt eine Seite gehört.</p>
+        <p>Lisa fragt sich „Woher stammt dieser Gedanke?“ und Jonas „Wo bin ich gerade stehen geblieben?“</p>
+        <p>Stellt euch vor, ihr sitzt neben Jonas und schlagt ihm vor, seine 40 Tabs einfach zu schließen. Damit verschwinden auch die kleinen Erinnerungen an alles, was er noch erledigen muss. Ein offenes Ticket erinnert ihn vielleicht daran, dass noch ein Test fehlt.</p>
+        <p>Für Jonas wäre eine aufgeräumte Tableiste allein also ein schlechter Maßstab. Entscheidend ist, ob er nach einem Projektwechsel wieder weiß, welche Aufgabe als Nächstes dran ist.</p>
+        <p class="cue">Die 40 Tabs sind ein Beispiel aus der Spanne von 30 bis 60 in Jonas’ Profil. Die Zahl gehört zur Persona.</p>
         <cite>Orbit Browser, manuelle Persona Jonas Weber, S. 1. Human-Centered Design, Abschnitt 3.1, S. 39–40.</cite>
       </template>
     </section>
@@ -261,8 +274,10 @@
           </figure>
       </div>
       <template>
-        <p>Morgens arbeitet Jonas am Warenkorb. Dann kommt der Anruf. Er wechselt zum Kundenportal und braucht dafür wieder ein Ticket und eine Testseite. In seiner bisherigen Tableiste unterscheiden sich die Symbole der beiden Tickets kaum.</p>
-        <p>In Orbit sind die Seiten nach Projekten getrennt. Jonas öffnet mit Strg + Umschalt + Leertaste die Befehlspalette und sucht nach „Kundenportal“. Nach dem Anruf kehrt er zum Webshop zurück. Sein Ziel ist, die Prüfung fortzusetzen, ohne die Seiten erneut zusammenzusuchen.</p>
+        <p>Jonas hat den Rabattcode eingegeben. Genau bevor er prüft, ob der Preis stimmt, klingelt das Telefon. Ein anderer Kunde kommt nicht mehr in sein Konto.</p>
+        <p>Normalerweise müsste Jonas nach dem Anruf die Testseite wieder heraussuchen. In Orbit ruft er über die Befehlspalette das Kundenportal auf und wechselt danach zurück zum Webshop. Wisst ihr noch, wie weit er war? Hatte er den Rabatt schon geprüft oder nur den Code eingegeben?</p>
+        <p>Hier steht seine eigene Notiz „Rabattcode im Warenkorb prüfen“. Damit weiß er, was er als Nächstes tun wollte. Ob der Preis stimmt, muss er noch prüfen.</p>
+        <p class="cue">Mit „Webshop“ beginnen, beim Anruf „Kundenportal“ wählen und vor der Auflösung kurz warten. Zurück auf „Webshop“ die Notiz zeigen.</p>
         <cite>Orbit, Ist- und Soll-Szenario für Jonas Weber. Orbit, detaillierte Funktionsübersicht, S. 1–3. <a href="https://github.com/Marvinhaemke/orbit-browser/tree/78da9c78cbed89e77c6125762af14351b787195e/overlay/browser" target="_blank" rel="noopener">Orbit-Oberfläche</a> mit fiktiven Beispieldaten.</cite>
       </template>
     </section>
@@ -289,8 +304,10 @@
           </figure>
       </div>
       <template>
-        <p>Im Kundenportal sieht Jonas nur die Webseite. Hält er die rechte Maustaste gedrückt, erscheint das Tab-Rad. In der Mitte steht der aktuelle Tab. Jonas bewegt die Maus zum Warenkorb und lässt los. Nach etwa einer halben Sekunde über einem Eintrag werden weitere Aktionen wie „Send to canvas“ verfügbar.</p>
-        <p>Für eine einzelne Seite nutzt Jonas das Rad. Wenn er das ganze Projekt braucht, sucht er in der Befehlspalette nach dem Rahmen. Über Alt + Umschalt + F holt er die klassische Ansicht zurück.</p>
+        <p>Im Fokusmodus verschwindet die Tableiste. Damit gewinnen wir Platz, nehmen Jonas aber auch eine vertraute Orientierungshilfe weg. Wie findet er jetzt den nächsten Tab?</p>
+        <p>Ein kurzer Rechtsklick öffnet das Seitenrad. Hält Jonas die Taste, sieht er das Tab-Rad. Hier ist der Login in der Mitte. Er zeigt auf den Warenkorb und lässt los. Für ein ganzes Projekt würde er stattdessen den Namen des Rahmens in der Befehlspalette suchen.</p>
+        <p>Mich interessiert besonders der erste Versuch. Woran erkennt jemand ohne Erklärung, dass längeres Drücken eine zweite Funktion hat? Genau das würde ich beobachten, bevor ich die Geste erkläre.</p>
+        <p class="cue">Auf der Folie das Tab-Rad vergrößern. Erst die Mitte, dann „Warenkorb“ zeigen. Mit Esc schließen. Eine zweite Live-Demo ist dafür nicht nötig.</p>
         <cite>Orbit, detaillierte Funktionsübersicht, S. 1–3. Originales Tab-Rad der <a href="https://github.com/Marvinhaemke/orbit-browser/tree/78da9c78cbed89e77c6125762af14351b787195e/overlay/browser" target="_blank" rel="noopener">Orbit-Oberfläche</a> mit fiktiven Beispieldaten.</cite>
       </template>
     </section>
@@ -309,7 +326,10 @@
         <p class="common"><strong>Gemeinsames Ziel</strong> Bei vielen offenen Tabs die Übersicht behalten</p>
       </div>
       <template>
-        <p>Lisa möchte ihre Gedanken der richtigen Quelle zuordnen. Jonas braucht einen direkten Weg zurück in ein unterbrochenes Projekt. Die beiden Perspektiven ergänzen sich. Das Canvas hält fest, was zusammengehört. Die Navigation führt zur passenden Seite zurück.</p>
+        <p>Ich komme noch mal auf die Frage vom Anfang zurück. Was wollte ich eigentlich mit diesem Tab? Lisa braucht die Verbindung zwischen einem Gedanken und seiner Quelle. Jonas braucht einen Hinweis auf seinen nächsten Arbeitsschritt.</p>
+        <p>Ob Orbit ihnen hilft, könnten wir mit zwei kleinen Aufgaben prüfen. Lisa soll am nächsten Tag zu einem Zitat den passenden Artikel finden. Jonas soll nach einem Anruf den unterbrochenen Test fortsetzen. Bei Lisa würde ich auf die richtige Quelle achten, bei Jonas auf den ersten Arbeitsschritt nach der Rückkehr.</p>
+        <p>Bei beiden würde ich auch auf die Zeit vor der Unterbrechung schauen. Wie viel Arbeit stecken sie ins Sortieren? Und wie oft müsste man zu einem Projekt zurückkehren, damit sich das lohnt? Damit sind wir bei unseren nächsten Schritten.</p>
+        <p class="cue">Die beiden Aufgaben sind Vorschläge für eine spätere Evaluation. Nach dem Vergleich an Folie 15 übergeben.</p>
         <cite>Persona-Dokument des Teams, S. 1 und 4. Manuell erstellte Primärpersona auf Basis einer offenen Befragung mit drei Personen. Orbit-Persona Jonas Weber, Szenarien und gemeinsamer Orbit-Prototyp des Teams.</cite>
       </template>
     </section>
@@ -319,14 +339,25 @@
         <h2>Nächste Schritte</h2>
         <div class="columns next-steps">
           <article><svg class="icon" aria-hidden="true"><use href="#i-list-checks"/></svg><h3>Evaluation</h3><ul><li>Prototyp potenziellen Nutzenden zeigen</li><li>Feedback zur Bedienung einholen</li></ul></article>
-          <article><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg><h3>Weiteres Vorgehen</h3><ul><li>Wechsel zwischen Canvas und Webseite weiter ausarbeiten</li></ul></article>
-          <article><svg class="icon" aria-hidden="true"><use href="#i-message-circle"/></svg><h3>Diskussion</h3><ul><li>Wann hilft euch ein Radialmenü beim Tabwechsel?</li><li>Wann wäre es eine Hürde?</li><li>Habt ihr schon mal eines genutzt?</li></ul></article>
+          <article><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg><h3>Weiteres Vorgehen</h3><ul><li>Wechsel zwischen Canvas und Webseite weiter ausarbeiten</li><li>Zwischen Containern wechseln, um dieselbe Website mit verschiedenen Logins zu nutzen</li></ul></article>
         </div>
       </div>
       <template>
-        <p>Beide Konzepte ergänzen sich im Orbit-Prototyp. Offen bleibt, wie viel Aufwand das Sortieren kostet und wie leicht man die Gesten entdeckt.</p>
-        <p>Würdet ihr für den Wechsel eher das Radialmenü, die Befehlspalette oder die klassische Tableiste verwenden? Wir freuen uns auf eure Fragen.</p>
+        <p>Als Nächstes möchten wir potenziellen Nutzenden den Prototyp zeigen und beobachten, wie sie zwischen einer Webseite und dem Canvas wechseln. Finden sie auch den Weg zurück zu ihrer Notiz?</p>
+        <p>Außerdem möchten wir den Wechsel zwischen Containern ausarbeiten. Jonas könnte dann dasselbe Ticketsystem für zwei Kunden mit unterschiedlichen Konten nutzen. Dabei sollte jederzeit erkennbar sein, mit welchem Konto er gerade arbeitet.</p>
         <cite>Human-Centered Design, Kapitel 3</cite>
+      </template>
+    </section>
+
+    <section class="slide thanks" data-chapter="Orbit Browser · Human-Centered Design" data-title="Danke und Diskussion">
+      <div class="content">
+        <h2>Danke!</h2>
+        <article><svg class="icon" aria-hidden="true"><use href="#i-message-circle"/></svg><h3>Diskussion</h3><ul><li>Wann hilft euch ein Radialmenü beim Tabwechsel?</li><li>Wann wäre es eine Hürde?</li><li>Habt ihr schon mal eines genutzt?</li></ul></article>
+      </div>
+      <template>
+        <p>Vielen Dank fürs Zuhören! Wer von euch hat schon einmal ein Radialmenü benutzt? Wo ist es euch begegnet?</p>
+        <p>Denkt an einen konkreten Tabwechsel. Wann würdet ihr das Rad ausprobieren und wann würdet ihr lieber bei der Tableiste bleiben?</p>
+        <cite>Diskussionsfragen des Teams zum Orbit-Prototyp.</cite>
       </template>
     </section>
     <nav id="controls" aria-label="Foliensteuerung">

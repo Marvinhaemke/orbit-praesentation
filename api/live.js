@@ -26,7 +26,7 @@ async function read() {
 }
 
 function valid({ slide, views, zoom }) {
-  return Number.isInteger(slide) && slide >= 1 && slide <= 15 &&
+  return Number.isInteger(slide) && slide >= 1 && slide <= 16 &&
     Array.isArray(views) && views.length === imageSlides.length &&
     views.every(n => Number.isInteger(n) && n >= 0 && n < 3) &&
     typeof zoom === 'boolean' && (!zoom || imageSlides.includes(slide));

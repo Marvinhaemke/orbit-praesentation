@@ -26,15 +26,18 @@ test('GET, Start, Beitritt, Bildwechsel und Ende', async () => {
   assert.equal((await change({ ...a, action: 'set', slide: 7 })).status, 409);
   assert.equal((await change({ ...updated, action: 'end', session: 'expired' })).status, 409);
   assert.deepEqual(await read(), updated);
+  const last = await (await change({ ...updated, action: 'set', slide: 16, zoom: false })).json();
+  assert.equal(last.slide, 16);
+  assert.deepEqual(await read(), last);
   const ended = await (await change({ action: 'end', session: a.session })).json();
   assert.equal(ended.session, null);
-  assert.ok(ended.revision > updated.revision);
+  assert.ok(ended.revision > last.revision);
   assert.equal((await change({ ...updated, action: 'set' })).status, 409);
   assert.equal((await read()).session, null);
 });
 
 test('Nur gültige Folien und Bildansichten akzeptieren', async () => {
-  for (const extra of [{ slide: 16 }, { slide: 0 }, { zoom: true }, { views: [0] },
+  for (const extra of [{ slide: 17 }, { slide: 0 }, { zoom: true }, { views: [0] },
     { views: [0, 0, 3, 0] }, { slide: '2' }, { action: 'delete' }]) {
     assert.equal((await change({ ...initial, ...extra })).status, 400);
   }

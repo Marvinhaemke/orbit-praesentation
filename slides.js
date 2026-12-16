@@ -99,7 +99,8 @@ function notes() {
 }
 function overview() {
   const fragment = document.createDocumentFragment();
-  body.style.setProperty('--rows', Math.ceil(slides.length/2));
+  const firstConcept = slides.findIndex(slide => slide.classList.contains('variant-a'));
+  body.style.setProperty('--rows', firstConcept > 0 ? Math.max(firstConcept, slides.length - firstConcept) : Math.ceil(slides.length/2));
   slides.forEach((slide,i) => {
     const button = document.createElement('button');
     const number = document.createElement('span');

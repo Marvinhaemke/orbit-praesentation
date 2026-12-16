@@ -24,10 +24,12 @@ Mit Node.js ab Version 22 lassen sich nach `npm ci` die Tests über `npm test` a
 - Mit den Pfeiltasten oder per Wischgeste zwischen Folien wechseln. Pos1 und Ende führen an den Anfang und zum Schluss.
 - **F** schaltet das Vollbild ein oder aus. **Ü** oder **O** öffnet die Übersicht.
 - **N** öffnet die Sprechnotizen und Quellen auf demselben Bildschirm. Die Pfeiltasten wechseln dabei auch die Notizen. **Esc** schließt den Dialog.
+- Für die Demo auf [Folie 5](https://orbit-praesentation.vercel.app/#5) den [Vortrag von Scott Jenson](https://www.youtube.com/watch?v=1fZTOjd_bOQ) pausieren und einen zweiten Tab im selben Orbit-Fenster offen lassen. Im Rahmen „Browser-UX“ die Notiz „Welche Aufgabe soll ein Tab für mich festhalten?“ vorbereiten. Die Zeitmarken in den Sprechnotizen zählen ab Beginn der Folie.
 - Die [Fokusgruppe](https://orbit-praesentation.vercel.app/#4) behandelt die bisherige Tab-Nutzung. [Folie 6](https://orbit-praesentation.vercel.app/#6) stellt beide Szenarien vor. [Folie 7](https://orbit-praesentation.vercel.app/#7) zeigt, wie die beiden Konzepte in einem Prototyp zusammenspielen.
 - **Konzept A – Recherche** (Mint) umfasst [Lisa A.](https://orbit-praesentation.vercel.app/#8), [ihre Recherche](https://orbit-praesentation.vercel.app/#9) und [das Speichern einer Notiz mit Quelle](https://orbit-praesentation.vercel.app/#10).
 - **Konzept B – Projektarbeit** (Orange) umfasst [Jonas Weber](https://orbit-praesentation.vercel.app/#11), [seinen Projektwechsel](https://orbit-praesentation.vercel.app/#12) und [die Navigation mit dem Tab-Rad](https://orbit-praesentation.vercel.app/#13).
 - Die Bilder auf den Folien 9, 10, 12 und 13 lassen sich per Klick vergrößern. Die Beschriftungen unter dem Bild wechseln die Ansicht. Über die Druckansicht lassen sich die Folien im Querformat als PDF sichern.
+- Nach dem [Vergleich](https://orbit-praesentation.vercel.app/#14) folgen die [nächsten Schritte](https://orbit-praesentation.vercel.app/#15) und die [Diskussionsfragen](https://orbit-praesentation.vercel.app/#16).
 
 ## Inhalte ändern
 
