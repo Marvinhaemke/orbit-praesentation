@@ -157,14 +157,19 @@ ul { padding:0 0 0 1.08em; margin:0; font-size:26px }
 li { padding-left:3px }
 li+li { margin-top:14px }
 li::marker { color:var(--accent); font-size:.78em }
-.agenda .columns, .end .columns { margin-top:80px }
+.agenda .columns { margin-top:80px }
 .agenda h2 { font-size:52px }
 .agenda .trio h3 { font-size:33px }
 .agenda article:nth-child(2) h3 { max-width:320px }
 .agenda .columns.trio { --column-inset:30px; grid-template-columns: 1fr 1.21fr .85fr }
 .agenda ul { padding-left:.85em }
 .agenda li { font-size:28px; text-wrap:balance }
-.end p { font-size:25px }
+.next-steps { gap:36px 68px; margin-top:50px }
+.next-steps article:last-child { grid-column:1/-1; border-top:1px solid var(--hair); padding-top:30px }
+.next-steps .icon { width:37px; height:37px; float:left; margin:1px 15px 0 0 }
+.next-steps ul { clear:left }
+.next-steps li { font-size:25px }
+.next-steps li+li { margin-top:9px }
 .problem .columns { gap:90px }
 .problem article:last-child h3,.problem article:last-child .icon { color:var(--lilac) }
 .problem li { font-size:25px }
@@ -184,7 +189,9 @@ li::marker { color:var(--accent); font-size:.78em }
 .six article { border-top:1px solid var(--hair); padding-top:23px }
 .six .icon { width:34px; height:34px; float:left; margin:0 14px 0 0; stroke-width:1.8 }
 .columns.six h3 { color:inherit; font-size:27px; line-height:34px; margin-bottom:13px }
-.columns.six p { font-size:23px }
+.six ul, .overview ul { clear:left; padding-left:23px }
+.columns.six li { font-size:23px; line-height:1.32 }
+.six li+li { margin-top:7px }
 .variants h2 { font-size:53px }
 .variants .columns { margin-top:46px; gap:76px }
 .variants article { border-top:2px solid var(--accent); padding-top:24px }
@@ -198,7 +205,8 @@ li::marker { color:var(--accent); font-size:.78em }
 .profile .role { font-size:29px; max-width:1020px; color:var(--white) }
 .profile .trio { margin-top:65px }
 .profile .trio h3 { font-size:28px; margin-bottom:16px }
-.profile .trio p { font-size:24px }
+.profile .trio li { font-size:24px }
+.profile .trio ul { padding-left:24px }
 .showcase .content { display:grid; align-items:center; grid-template-columns:1fr 596px; gap:68px }
 .showcase h2 { font-size:59px; line-height:1.06 }
 .showcase h3 { font-size:27px; margin:31px 0 10px; color:var(--white) }
@@ -216,6 +224,7 @@ li::marker { color:var(--accent); font-size:.78em }
 .overview .columns { margin-top:42px }
 .overview .icon { width:35px; height:35px; float:left; margin:2px 15px 0 0 }
 .overview h3 { font-size:30px }
+.overview li { font-size:25px }
 .overview .intro { max-width:1100px }
 .overview .bridge { margin-top:40px; padding-top:24px; border-top:1px solid var(--hair); font-size:27px; color:var(--white); font-weight:550; text-wrap:balance }
 .comparison table { table-layout:fixed; border-collapse:collapse; text-align:left; margin-top:46px; width:100% }
@@ -328,6 +337,8 @@ li::marker { color:var(--accent); font-size:.78em }
   .slide .columns h3 { line-height:1.22; text-wrap:pretty }
   .slide .columns li+li,.columns p+p { margin-top:8px }
   .slide .columns ul { clear:left; font-size:19px }
+  .showcase ul {font-size:19px}
+  .slide.variants .columns h3 {display:flow-root}
   .variants dl > div { grid-template-columns:92px 1fr; padding:6px 0 }
   .variants dt { font-size:16px }
   .counts { display:block; margin:18px 0 0 }

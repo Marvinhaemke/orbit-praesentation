@@ -45,8 +45,10 @@ if (location.protocol === 'https:' || location.protocol === 'http:') {
     status();
   }
   function receive(next, force = false) {
-    if (next.revision < state.revision && (next.session || next.revision ||
-        (state.session && state.expires > Date.now()))) return;
+    // Nach einer Pause darf auch eine inzwischen abgelaufene Sitzung verschwinden.
+    // Sonst weder den Stand zurücksetzen noch eine beendete Sitzung neu öffnen.
+    const expires = state.expires ?? (state.revision / 1000 + 30 * 60 * 1000);
+    if (next.revision < state.revision && (next.session || Date.now() < expires)) return;
     const wasLive = joined();
     const changed = state.session !== next.session;
     const refresh = force || disconnected || next.revision !== state.revision;
@@ -89,7 +91,7 @@ if (location.protocol === 'https:' || location.protocol === 'http:') {
       paragraph('Du kannst lokal weiterblättern. Sobald die Verbindung steht, erscheint wieder die gemeinsame Folie.');
       action('Erneut verbinden', 'primary', () => schedule(0));
     } else if (!state.session) {
-      paragraph('Alle mit dieser Website im Browser steigen automatisch ein und können mitsteuern. Das gilt auch für Personen, die später dazukommen.');
+      paragraph('Wer die Website geöffnet hat, nimmt automatisch teil und kann mitsteuern. Das gilt auch für alle, die später dazukommen.');
       paragraph('Ihr teilt die Folie, die Bildauswahl und den Bildzoom. Notizen und Vollbild bleiben auf deinem Gerät.');
       action('Gemeinsam starten', 'primary', () => send('start'));
       action('Abbrechen', 'secondary', dismiss);
