@@ -9,9 +9,10 @@ Die statische Website läuft direkt im Browser. Lokal genügt es, `index.html` z
 - Mit den Pfeiltasten oder per Wischgeste zwischen Folien wechseln. Pos1 und Ende führen an den Anfang und zum Schluss.
 - **F** schaltet das Vollbild ein oder aus. **Ü** oder **O** öffnet die Übersicht.
 - **N** öffnet die Sprechnotizen und Quellen auf demselben Bildschirm. Die Pfeiltasten wechseln dabei auch die Notizen. **Esc** schließt den Dialog.
-- Die Bilder auf den Folien 10, 12 und 13 lassen sich per Klick vergrößern. Die Beschriftungen unter dem Bild wechseln die Ansicht.
+- Die Bilder auf den Folien 9, 10, 12 und 13 lassen sich per Klick vergrößern. Die Beschriftungen unter dem Bild wechseln die Ansicht.
 - [Fokusgruppe](https://orbit-praesentation.vercel.app/#4) behandelt die bisherige Tab-Nutzung. Konzept A (Mint) folgt Lisa auf den Folien 7, 9 und 12. Konzept B (Orange) folgt Jonas auf den Folien 8, 10 und 13.
-- Folie 11 zeigt, wie das Canvas und die Navigation im gemeinsamen Orbit-Prototyp zusammenwirken. Der URL-Zusatz `#10` führt direkt zum Projektwechsel. Über die Druckansicht lassen sich die Folien im Querformat als PDF sichern.
+- [Lisas Szenario](https://orbit-praesentation.vercel.app/#9) und [Jonas’ Szenario](https://orbit-praesentation.vercel.app/#10) zeigen jeweils den bisherigen Ablauf und den geplanten Ablauf mit Orbit. Auf [Folie 12](https://orbit-praesentation.vercel.app/#12) führen die Ansichten vom Seitenrad über die Auswahl des Rahmens zur Notiz mit Quellenadresse.
+- Folie 11 zeigt, wie das Canvas und die Navigation im gemeinsamen Orbit-Prototyp zusammenwirken. Über die Druckansicht lassen sich die Folien im Querformat als PDF sichern.
 
 ## Inhalte ändern
 

@@ -24,8 +24,6 @@
     <symbol id="i-keyboard" viewBox="0 0 24 24"><path d="M10 8h.01" /><path d="M12 12h.01" /><path d="M14 8h.01" /><path d="M16 12h.01" /><path d="M18 8h.01" /><path d="M6 8h.01" /><path d="M7 16h10" /><path d="M8 12h.01" /><rect width="20" height="16" x="2" y="4" rx="2" /></symbol>
     <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" /><circle cx="12" cy="12" r="3" /></symbol>
     <symbol id="i-monitor" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2" /><line x1="8" x2="16" y1="21" y2="21" /><line x1="12" x2="12" y1="17" y2="21" /></symbol>
-    <symbol id="i-book-open" viewBox="0 0 24 24"><path d="M12 5v16" /><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></symbol>
-    <symbol id="i-file-search" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><circle cx="11.5" cy="14.5" r="2.5" /><path d="M13.3 16.3 15 18" /></symbol>
     <symbol id="i-zoom-in" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" /><line x1="21" x2="16.65" y1="21" y2="16.65" /><line x1="11" x2="11" y1="8" y2="14" /><line x1="8" x2="14" y1="11" y2="11" /></symbol>
     <symbol id="i-panels-top-left" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" /><path d="M3 9h18" /><path d="M9 21V9" /></symbol>
     <symbol id="i-list-checks" viewBox="0 0 24 24"><path d="M13 5h8" /><path d="M13 12h8" /><path d="M13 19h8" /><path d="m3 17 2 2 4-4" /><path d="m3 7 2 2 4-4" /></symbol>
@@ -168,18 +166,31 @@
       </template>
     </section>
 
-    <section class="slide story variant-a" data-chapter="Konzept A · Ist-Szenario" data-title="Lisas Birkenbihl-Recherche">
+    <section class="slide showcase variant-a project-story" data-chapter="Konzept A · Szenario" data-title="Lisas Birkenbihl-Recherche">
       <div class="content">
-        <h2>Lisas Recherche zu Vera F. Birkenbihl</h2>
-        <div class="columns story-pair">
-          <article><svg class="icon" aria-hidden="true"><use href="#i-book-open"/></svg><h3>Was funktioniert</h3><ul><li>Bei der Vorbereitung auf ihre Masterarbeit entdeckt Lisa auf YouTube einen Vortrag über „gehirn-gerechtes Lernen“.</li><li>Innerhalb weniger Tage öffnet sie über 100 Tabs. Farbige Gruppen in Brave trennen Vorträge, Interviews und Kritik.</li><li>Über die Tab-Suche findet sie bekannte Titel wieder.</li></ul></article>
-          <article><svg class="icon" aria-hidden="true"><use href="#i-file-search"/></svg><h3>Was verloren geht</h3><p>In der Gruppe „Videos/Vorlesungen“ liegen über 60 Tabs. Lisa startet einen Vortrag erneut, obwohl sie ihn schon gesehen hat.</p><p>Ihre Notizen stehen in Obsidian. Fehlt dort der Link, weiß Lisa später nicht mehr, welche Aussage zu welchem Video gehört.</p></article>
+        <div>
+          <p class="eyebrow">Szenario</p>
+          <h2>Recherche zu Vera F. Birkenbihl</h2>
+          <h3>Ist-Szenario</h3>
+          <p>Lisa hat über 100 Tabs in Brave geöffnet. Ihre Notizen liegen in Obsidian. Fehlt der Link, weiß sie später oft nicht mehr, woher ein Zitat stammt.</p>
+          <h3>Soll-Szenario mit Orbit</h3>
+          <p>Lisa sammelt Vorträge und Interviews als Karten auf dem Canvas. Ein Zitat speichert sie als Notiz. Orbit ergänzt die Adresse des Fachartikels.</p>
         </div>
+        <figure>
+          <button type="button" class="shot" aria-label="Lisas Recherche vergrößern">
+            <img data-view="quellen" data-caption="Lisas Notizen zum Vortrag und zum Interview" src="assets/quellen.webp" alt="Im Rahmen „Birkenbihl · Vorträge“ sind die beiden Videokarten mit Lisas eigenen Notizen verbunden.">
+            <img hidden data-view="kritik" data-caption="Text und Quellenadresse in einer Notiz" src="assets/kritik.webp" alt="Im Rahmen „Methode & Kritik“ steht neben dem Fachartikel eine Notiz mit dem markierten Text und der Adresse des Artikels.">
+            <img hidden data-view="recherche-canvas" data-caption="Beide Themenrahmen auf Lisas Canvas" src="assets/recherche-canvas.webp" alt="Die Rahmen „Birkenbihl · Vorträge“ und „Methode & Kritik“ liegen auf dem Canvas nebeneinander.">
+            <svg class="icon" aria-hidden="true"><use href="#i-zoom-in"/></svg>
+          </button>
+          <figcaption aria-live="polite">Lisas Notizen zum Vortrag und zum Interview</figcaption>
+          <div class="choices" role="group" aria-label="Ansicht auswählen"><button type="button" data-choice="quellen" aria-pressed="true">Vorträge</button><button type="button" data-choice="kritik" aria-pressed="false">Fachartikel</button><button type="button" data-choice="recherche-canvas" aria-pressed="false">Canvas</button></div>
+        </figure>
       </div>
       <template>
-        <p>Aus einem Vortrag wird eine dreiwöchige Recherche. Die Farben helfen Lisa beim Sortieren. Doch die größte Gruppe heißt „Später sortieren“. Auch ihre zusätzliche Ablage in Lesezeichen macht es schwerer, den Überblick zu behalten.</p>
-        <p>Um Gedanken mit Fundstellen zu verbinden, müsste Lisa die URL jedes Mal nach Obsidian kopieren. Das tut sie nur noch gelegentlich. Sie findet zwar den Vortrag wieder, aber der Anlass für ihre Notiz fehlt.</p>
-        <cite>Ist-Szenario des Teams zur Recherche über Vera F. Birkenbihl. Die Tabzahlen sind Angaben aus dem Szenario. Human-Centered Design, Abschnitt 3.2, S. 41–46.</cite>
+        <p>Für ihre Masterarbeit recherchiert Lisa zu Birkenbihls Vortrag über „gehirn-gerechtes Lernen“. Nach wenigen Tagen hat sie über 100 Tabs offen, davon über 60 allein in der Videogruppe. Brave hilft beim Sortieren. Die Links muss Lisa aber von Hand nach Obsidian kopieren.</p>
+        <p>Lisa installiert Orbit unter Windows. Ihr gefällt, dass der Fokusmodus die Leisten ausblendet. Auf dem Canvas legt sie getrennte Rahmen für Vorträge und Fachartikel an. Liest sie später ein Zitat nach, steht die Adresse des Artikels direkt darunter.</p>
+        <cite>Ist- und Soll-Szenario des Teams zu Lisas Birkenbihl-Recherche. Die Tabzahlen stammen aus dem Ist-Szenario. Human-Centered Design, Abschnitt 3.2, S. 41–46. <a href="https://github.com/Marvinhaemke/orbit-browser/tree/78da9c78cbed89e77c6125762af14351b787195e/overlay/browser" target="_blank" rel="noopener">Orbit-Oberfläche</a> mit fiktiven Beispieldaten.</cite>
       </template>
     </section>
 
@@ -226,32 +237,31 @@
       </template>
     </section>
 
-    <section class="slide showcase variant-a" data-chapter="Konzept A · Orbit-Prototyp" data-title="Quellen und Notizen auf dem Canvas">
+    <section class="slide showcase variant-a radial" data-chapter="Konzept A · Orbit-Prototyp" data-title="Vom Zitat zur Notiz">
       <div class="content">
         <div>
           <p class="eyebrow">Visuelle Organisation</p>
-          <h2>Quellen und Notizen auf dem Canvas</h2>
-          <h3>Was war an dem Vortrag wichtig?</h3>
-          <p>Im Beispiel steht neben der Videokarte eine Frage zur Motivation beim Lernen. Eine Linie verbindet die Notiz mit der Karte.</p>
-          <h3>Wie lassen sich Quellen trennen?</h3>
-          <p>Ein Rahmen enthält Birkenbihls Vorträge, ein weiterer die Kritik an ihrer Methode. Beide bleiben auf derselben Arbeitsfläche sichtbar.</p>
+          <h2>Vom Zitat zur Notiz</h2>
+          <h3>Text markieren</h3>
+          <p>Lisa markiert eine Passage im Fachartikel. Ein kurzer Rechtsklick öffnet das Seitenrad. Unter „Send to canvas“ wählt sie „Save text as note“.</p>
+          <h3>Quelle wiederfinden</h3>
+          <p>Im Rahmen „Methode &amp; Kritik“ findet Lisa die Notiz mit dem Zitat und der Webadresse des Artikels. Sie kann direkt ergänzen, warum die Passage wichtig ist.</p>
         </div>
         <figure>
-            <button type="button" class="shot" aria-label="Canvas vergrößern">
-              <img data-view="quellen" data-caption="Beispiel im Orbit-Prototyp mit fiktiven Notizen" src="assets/quellen.webp" alt="Ein Vortrag und ein Interview sind jeweils mit einer eigenen Notiz verbunden.">
-              <img hidden data-view="kritik" data-caption="Eigener Rahmen für die Auseinandersetzung mit der Methode" src="assets/kritik.webp" alt="Quellen zur Methode und zu ihrer Kritik, jeweils mit einer offenen Frage.">
-              <img hidden data-view="recherche-canvas" data-caption="Beide Rahmen auf derselben Arbeitsfläche" src="assets/recherche-canvas.webp" alt="Die zwei Rahmen für Vorträge und Methodenkritik liegen nebeneinander.">
-              <img hidden data-view="kartenmenue" data-caption="„Connect“ verbindet die Karte mit der Notiz." src="assets/kartenmenue.webp" alt="Das Kartenmenü zeigt unter anderem die Befehle Note, Connect und Peek.">
-              <svg class="icon" aria-hidden="true"><use href="#i-zoom-in"/></svg>
-            </button>
-            <figcaption aria-live="polite">Beispiel im Orbit-Prototyp mit fiktiven Notizen</figcaption>
-            <div class="choices" role="group" aria-label="Ansicht auswählen"><button type="button" data-choice="quellen" aria-pressed="true">Vorträge</button><button type="button" data-choice="kritik" aria-pressed="false">Kritik</button><button type="button" data-choice="recherche-canvas" aria-pressed="false">Canvas</button><button type="button" data-choice="kartenmenue" aria-pressed="false">Kartenmenü</button></div>
-          </figure>
+          <button type="button" class="shot" aria-label="Ansicht im Orbit-Prototyp vergrößern">
+            <img data-view="seitenrad" data-caption="„Send to canvas“ im Seitenrad" src="assets/seitenrad.webp" alt="Über „Send to canvas“ kann Lisa die Seite als Karte oder markierten Text als Notiz speichern.">
+            <img hidden data-view="ablage" data-caption="Lisa wählt den Rahmen „Methode & Kritik“ aus." src="assets/ablage.webp" alt="Im Untermenü von „Save text as note“ ist der Rahmen „Methode & Kritik“ hervorgehoben.">
+            <img hidden data-view="quellnotiz" data-caption="Beispielnotiz mit fiktivem Text und Quellenadresse" src="assets/quellnotiz.webp" alt="Die Notiz enthält die Frage „Welche Rolle spielt Neugier beim Lernen?“ und darunter die Adresse https://lernen.example/methode.">
+            <svg class="icon" aria-hidden="true"><use href="#i-zoom-in"/></svg>
+          </button>
+          <figcaption aria-live="polite">„Send to canvas“ im Seitenrad</figcaption>
+          <div class="choices" role="group" aria-label="Ansicht auswählen"><button type="button" data-choice="seitenrad" aria-pressed="true">Seitenrad</button><button type="button" data-choice="ablage" aria-pressed="false">Rahmen</button><button type="button" data-choice="quellnotiz" aria-pressed="false">Notiz</button></div>
+        </figure>
       </div>
       <template>
-        <p>Hier sehen wir ein Funktionsbeispiel im Orbit-Prototyp. Die Karte links führt zum Vortrag. Die Notiz rechts hält fest, dass das Video schon angesehen wurde und welche Frage noch offen ist. Diese Angaben trägt die Person selbst ein.</p>
-        <p>Im Kartenmenü verbindet „Connect“ die Quelle mit einer Notiz. Im zweiten Rahmen liegt die Sekundärliteratur. Die Gesamtansicht zeigt die beiden Gruppen nebeneinander.</p>
-        <cite>Orbit, detaillierte Funktionsübersicht, S. 1–3. <a href="https://github.com/Marvinhaemke/orbit-browser/tree/78da9c78cbed89e77c6125762af14351b787195e/overlay/browser" target="_blank" rel="noopener">Orbit-Oberfläche</a> mit fiktiven Beispieldaten.</cite>
+        <p>Einen Vortrag speichert Lisa als Karte, indem sie die Seite oder den Link aufs Canvas schickt. Im Fachartikel interessiert sie nur eine Passage. In unserem Beispiel markiert sie die Frage „Welche Rolle spielt Neugier beim Lernen?“</p>
+        <p>Nach dem Rechtsklick wählt Lisa „Send to canvas“ und „Save text as note“. Sie legt die Notiz im Rahmen „Methode &amp; Kritik“ ab. Orbit fügt die Webadresse unter dem Text ein. Lisa kann jetzt ihre Gedanken dazu aufschreiben.</p>
+        <cite>Soll-Szenario des Teams zu Lisas Birkenbihl-Recherche. Orbit, detaillierte Funktionsübersicht, S. 1–3. <a href="https://github.com/Marvinhaemke/orbit-browser/tree/78da9c78cbed89e77c6125762af14351b787195e/overlay/browser" target="_blank" rel="noopener">Orbit-Oberfläche</a> mit fiktiven Beispieldaten.</cite>
       </template>
     </section>
 
@@ -290,8 +300,8 @@
           <thead><tr><th scope="col">Merkmal</th><th scope="col" class="part-a">Konzept A</th><th scope="col" class="part-b">Konzept B</th></tr></thead>
           <tbody>
             <tr><th scope="row">Persona</th><td>Lisa, Masterstudentin mit Schwerpunkt Mensch-Computer-Interaktion</td><td>Jonas, Webentwickler mit mehreren Kundenprojekten</td></tr>
-            <tr><th scope="row">Szenario</th><td>Vorträge und Kritik zur Birkenbihl-Methode den eigenen Notizen zuordnen</td><td>Zwischen Kundenprojekten wechseln und die Arbeit fortsetzen</td></tr>
-            <tr><th scope="row">Im Prototyp</th><td>Canvas mit Karten, Rahmen und Notizen</td><td>Fokusmodus, Tab-Rad und Befehlspalette</td></tr>
+            <tr><th scope="row">Szenario</th><td>Vorträge sammeln und die Quelle eines Zitats wiederfinden</td><td>Zwischen Kundenprojekten wechseln und die Arbeit fortsetzen</td></tr>
+            <tr><th scope="row">Im Prototyp</th><td>Seitenrad und Canvas mit Karten, Rahmen und Notizen</td><td>Fokusmodus, Tab-Rad und Befehlspalette</td></tr>
           </tbody>
         </table>
         <p class="common"><strong>Gemeinsames Ziel</strong> Beide wollen bei vielen offenen Tabs die Übersicht behalten.</p>
@@ -306,7 +316,7 @@
       <div class="content">
         <h2>Nächste Schritte</h2>
         <div class="columns trio">
-          <article><svg class="icon" aria-hidden="true"><use href="#i-list-checks"/></svg><h3>Fazit</h3><p>Lisa möchte beim Öffnen eines Videos ihre Notiz wiederfinden. Jonas will nach einer Unterbrechung im Projekt weiterarbeiten.</p></article>
+          <article><svg class="icon" aria-hidden="true"><use href="#i-list-checks"/></svg><h3>Fazit</h3><p>Lisa will zu einem Zitat den passenden Artikel wiederfinden. Jonas will nach einer Unterbrechung im Projekt weiterarbeiten.</p></article>
           <article><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg><h3>Weiteres Vorgehen</h3><p>Den Wechsel zwischen Canvas und Webseite weiter ausarbeiten. Wie findet man von einer Quelle zur passenden Notiz zurück?</p></article>
           <article><svg class="icon" aria-hidden="true"><use href="#i-message-circle"/></svg><h3>Diskussion</h3><p>Wann hilft euch ein Radialmenü beim Tabwechsel? Wann wäre es eine Hürde?</p></article>
         </div>

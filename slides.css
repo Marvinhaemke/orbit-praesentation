@@ -195,10 +195,6 @@ li::marker { color:var(--accent); font-size:.78em }
 .profile .trio { margin-top:65px }
 .profile .trio h3 { font-size:28px; margin-bottom:16px }
 .profile .trio p { font-size:24px }
-.story .columns { grid-template-columns:1.18fr 1fr; gap:80px }
-.story .icon { float:left; width:36px; height:36px; margin:1px 15px 0 0 }
-.story li, .story p { font-size:24px }
-.story h3 { font-size:30px; margin-bottom:26px }
 .showcase .content { display:grid; align-items:center; grid-template-columns:1fr 596px; gap:68px }
 .showcase h2 { font-size:59px; line-height:1.06 }
 .showcase h3 { font-size:27px; margin:31px 0 10px; color:var(--white) }
@@ -211,7 +207,7 @@ li::marker { color:var(--accent); font-size:.78em }
 .showcase .shot img { object-fit:contain; height:100%; min-height:0; min-width:0; max-width:100%; position:absolute; inset:0 }
 .showcase .choices { justify-content:center; margin-top:13px }
 .showcase .choices button { font-size:20px; padding:6px 0 8px }
-.radial .shot:has([data-view="tab-rad"]:not([hidden])) { box-shadow:none; background:none }
+.radial .shot:has(:is([data-view="tab-rad"],[data-view="seitenrad"],[data-view="ablage"]):not([hidden])) { box-shadow:none; background:none }
 .radial .shot:has([data-view="tab-rad"]:not([hidden])) img { transform:scale(1.05) }
 .overview .columns { margin-top:42px }
 .overview .icon { width:35px; height:35px; float:left; margin:2px 15px 0 0 }
