@@ -40,7 +40,7 @@ function show(index, sync = true) {
   slides.forEach((s,i) => s.classList.toggle('active',i === current));
   const active = slides[current];
   active.scrollTop = 0;
-  deck.classList.toggle('light',active.matches('.paper,.pale,.mint,.lavender'));
+  deck.classList.toggle('light',active.matches('.paper'));
   $('prev').disabled = current === 0;
   $('next').disabled = current === slides.length - 1;
   $('counter').innerHTML = pad(current + 1) + ' <span>/</span> ' + pad(slides.length);
@@ -72,6 +72,8 @@ function overview() {
     const number = document.createElement('span');
     number.textContent = pad(i + 1);
     button.append(number, slide.dataset.title);
+    if (slide.classList.contains('variant-a')) button.classList.add('variant-a-link');
+    if (slide.classList.contains('variant-b')) button.classList.add('variant-b-link');
     if (i === current) button.setAttribute('aria-current','page');
     button.onclick = () => { panel.close(); show(i); };
     fragment.append(button);
